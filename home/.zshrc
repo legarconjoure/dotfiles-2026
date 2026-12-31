@@ -353,9 +353,6 @@ unalias browser 2>/dev/null || true
 alias browser="/Users/vince/.local/bin/browser"
 # <<< browser-use terminal installer <<<
 
-# Added by MTPLX.app — terminal command
-export PATH="$HOME/.mtplx/bin:$PATH"
-
 export PATH="/Users/vince/.bend/bin:$PATH"
 
 # >>> Magnitude CLI PATH >>>
