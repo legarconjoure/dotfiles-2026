@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/assets/oh-my-opencode.schema.json",
+  "agents": {
+    "sisyphus": {
+      "model": "opencode/qwen3.6-plus-free"
+    },
+    "hephaestus": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "medium"
+    },
+    "oracle": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "high"
+    },
+    "explore": {
+      "model": "opencode/gpt-5-nano"
+    },
+    "multimodal-looker": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "medium"
+    },
+    "prometheus": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "max"
+    },
+    "metis": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "max"
+    },
+    "momus": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "xhigh"
+    },
+    "atlas": {
+      "model": "opencode/gpt-5-nano"
+    },
+    "sisyphus-junior": {
+      "model": "opencode/gpt-5-nano"
+    },
+    "librarian": {
+      "model": "opencode/gpt-5-nano"
+    }
+  },
+  "categories": {
+    "visual-engineering": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "high"
+    },
+    "ultrabrain": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "xhigh"
+    },
+    "deep": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "medium"
+    },
+    "artistry": {
+      "model": "opencode/gpt-5-nano",
+      "variant": "high"
+    },
+    "quick": {
+      "model": "opencode/gpt-5-nano"
+    },
+    "unspecified-low": {
+      "model": "opencode/gpt-5-nano"
+    },
+    "unspecified-high": {
+      "model": "opencode/gpt-5-nano"
+    },
+    "writing": {
+      "model": "opencode/gpt-5-nano"
+    }
+  }
+}

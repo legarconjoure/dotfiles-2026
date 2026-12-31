@@ -1,0 +1,2 @@
+# Point Octave symbolic package to uv venv Python
+setenv("PYTHON", "/Users/vince/.venvs/octave/bin/python");

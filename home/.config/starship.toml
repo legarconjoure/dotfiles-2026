@@ -1,0 +1,119 @@
+# Foxberry prompt for Starship.
+# Part of Foxberry, a light Nord theme. MIT license; see LICENSE and THIRD_PARTY_NOTICES.md.
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# The base prompt, used where foxbox is off: the same fields as foxbox's box prompt, on a bar
+# of light cell backgrounds (the box paper) with square ends instead of the drawn box. The bar
+# fills the first line ($fill); the second line is the ❯ alone.
+
+# timeout for custom modules (ms); the default 500 can be too short for a cold osascript after login
+command_timeout = 2000
+
+# a blank line before the prompt
+add_newline = true
+
+palette = 'foxberry'
+
+format = """
+ [ ](bg:paper)[ ⌘](fg:logo bold bg:paper)\
+$directory\
+$git_branch\
+$git_status\
+$nodejs\
+$bun\
+$rust\
+$golang\
+$php\
+$python\
+$conda\
+$fill\
+${custom.clock}[ ](bg:paper)[ ](bg:paper) \
+\n $character"""
+
+[fill]
+symbol = " "
+style = "bg:paper"
+
+[directory]
+style = "fg:dir bold bg:paper"
+format = "[  $path]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[git_branch]
+symbol = ""
+style = "fg:git bg:paper"
+format = '[   $symbol $branch]($style)'
+
+[git_status]
+style = "fg:git bg:paper"
+format = '[( $all_status$ahead_behind)]($style)'
+
+[nodejs]
+symbol = ""
+style = "fg:lang bg:paper"
+format = '[   $symbol ($version)]($style)'
+
+[bun]
+symbol = ""
+style = "fg:lang bg:paper"
+format = '[   $symbol ($version)]($style)'
+
+[rust]
+symbol = ""
+style = "fg:lang bg:paper"
+format = '[   $symbol ($version)]($style)'
+
+[golang]
+symbol = ""
+style = "fg:lang bg:paper"
+format = '[   $symbol ($version)]($style)'
+
+[php]
+symbol = ""
+style = "fg:lang bg:paper"
+format = '[   $symbol ($version)]($style)'
+
+[python]
+symbol = ""
+style = "fg:lang bg:paper"
+format = '[   $symbol( $version)(\(#$virtualenv\))]($style)'
+
+[conda]
+symbol = " "
+style = "fg:lang bg:paper"
+format = '[   $symbol$environment]($style)'
+ignore_base = false
+
+[custom.spotify]
+# track now playing in Spotify (AppleScript; pgrep avoids launching the app)
+command = "pgrep -x Spotify >/dev/null || exit 0; osascript -e 'tell application \"Spotify\"' -e 'set stx to player state as string' -e 'if stx is \"stopped\" then return \"  \"' -e 'set trk to artist of current track & \" - \" & name of current track' -e 'if stx is \"playing\" then' -e 'return \"   \" & trk' -e 'else if stx is \"paused\" then' -e 'return \"   \" & trk' -e 'end if' -e 'end tell' 2>/dev/null"
+when = "pgrep -x Spotify"
+shell = ["sh"]
+style = ""
+format = '[$output ](fg:spotify)'
+
+[custom.clock]
+# the clock face icon shows the current full hour (nf-md-clock_time_*)
+command = "h=$(date +%l | tr -d ' '); case $h in 1) i=󱑋;; 2) i=󱑌;; 3) i=󱑍;; 4) i=󱑎;; 5) i=󱑏;; 6) i=󱑐;; 7) i=󱑑;; 8) i=󱑒;; 9) i=󱑓;; 10) i=󱑔;; 11) i=󱑕;; 12) i=󱑖;; esac; printf '%s %s' $i $(date +%R)"
+when = true
+shell = ["sh"]
+style = ""
+format = '[$output](fg:clock bg:paper)'
+
+[palettes.foxberry]
+paper = "#F3F5F9"
+logo = "#2e3440"
+# the folder in Foxberry frost, as the folders in the Zed tree
+dir = "#36816f"
+git = "#6a7488"
+lang = "#5374b3"
+clock = "#6a7488"
+spotify = "#4e8044"

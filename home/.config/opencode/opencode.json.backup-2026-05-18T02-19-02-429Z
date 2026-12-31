@@ -1,0 +1,47 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "nvidia": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "NVIDIA NIM",
+      "options": {
+        "baseURL": "https://inference-api.nvidia.com/v1",
+        "apiKey": "sk-aCZ0SnvSoLFM482s6qS-iQ"
+      },
+      "models": {
+        "aws/anthropic/bedrock-claude-opus-4-6": {
+          "name": "aws/anthropic/bedrock-claude-opus-4-6"
+        }
+      }
+    },
+    "omlx": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "oMLX",
+      "options": {
+        "baseURL": "http://127.0.0.1:8000/v1",
+        "apiKey": "3176"
+      },
+      "models": {
+        "models--Jackrong--MLX-Qwopus3.5-27B-v3-4bit-link": {
+          "name": "models--Jackrong--MLX-Qwopus3.5-27B-v3-4bit-link",
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 32768,
+            "output": 32768
+          }
+        }
+      }
+    }
+  },
+  "plugin": [
+    "oh-my-openagent@latest"
+  ],
+  "model": "omlx/models--Jackrong--MLX-Qwopus3.5-27B-v3-4bit-link"
+}

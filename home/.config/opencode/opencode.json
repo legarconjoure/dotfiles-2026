@@ -1,0 +1,102 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "caveman": {
+      "command": [
+        "/Users/vince/.caveman/bin/caveman-mcp"
+      ],
+      "enabled": true,
+      "type": "local"
+    },
+    "open-iphone-use": {
+      "command": [
+        "/Users/vince/.local/share/open-iphone-use/runtime/venv/bin/open-iphone-use",
+        "mcp"
+      ],
+      "enabled": true,
+      "type": "local"
+    },
+    "poo": {
+      "command": [
+        "/Applications/Poo.app/Contents/Resources/bin/poo",
+        "mcp"
+      ],
+      "enabled": true,
+      "type": "local"
+    }
+  },
+  "model": "opencode/hy4-flash-free",
+  "plugin": [
+    "oh-my-openagent@latest"
+  ],
+  "provider": {
+    "anthropic": {
+      "options": {
+        "baseURL": "http://127.0.0.1:8787/w/opencode/anthropic/v1"
+      }
+    },
+    "nvidia": {
+      "models": {
+        "aws/anthropic/bedrock-claude-opus-4-6": {
+          "name": "aws/anthropic/bedrock-claude-opus-4-6"
+        }
+      },
+      "name": "NVIDIA NIM",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "apiKey": "sk-aCZ0SnvSoLFM482s6qS-iQ",
+        "baseURL": "https://inference-api.nvidia.com/v1"
+      }
+    },
+    "omlx": {
+      "models": {
+        "models--Jackrong--MLX-Qwopus3.5-27B-v3-4bit-link": {
+          "limit": {
+            "context": 32768,
+            "output": 32768
+          },
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "name": "models--Jackrong--MLX-Qwopus3.5-27B-v3-4bit-link"
+        },
+        "scaryrawr--occamy-1.0-oQ5e-mtp": {
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          },
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "name": "scaryrawr--occamy-1.0-oQ5e-mtp"
+        }
+      },
+      "name": "oMLX",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "apiKey": "3176",
+        "baseURL": "http://127.0.0.1:8000/v1"
+      }
+    },
+    "openai": {
+      "options": {
+        "baseURL": "http://127.0.0.1:8787/w/opencode/openai/v1"
+      }
+    },
+    "opencode-go": {
+      "options": {
+        "baseURL": "http://127.0.0.1:8787/w/opencode/compat/opencode-go/v1"
+      }
+    }
+  }
+}

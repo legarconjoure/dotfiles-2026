@@ -1,0 +1,17 @@
+Create a single self-contained HTML file that renders a photorealistic voxel scene of a Japanese pagoda at night using Three.js (load Three.js and OrbitControls from a CDN). I need ALL the fancy features below.
+
+Scene requirements:
+- A detailed multi-tier Japanese pagoda built from voxels, with glowing lanterns and warm light spilling from each tier.
+- A beautiful surrounding garden with manicured trees (cherry blossom and pine), stone paths, and bamboo.
+- A red arched bridge (torii-style) crossing a pond.
+- A reflective pond with water, ripples, and colorful koi fish swimming in it.
+- Trees, flowers, rocks, lanterns, and small details throughout.
+- Photorealistic voxel aesthetic with soft shadows, fog, and bloom/glow lighting.
+
+Interactive features (ALL required):
+- Night mode: a moody night sky with stars and a moon, plus a toggle button to switch between night and day.
+- Auto rotation: the camera slowly orbits the scene automatically.
+- Manual rotation: mouse drag / OrbitControls to rotate, zoom, and pan manually. Auto rotation should pause on interaction and resume after inactivity.
+- On-screen controls / hint text explaining the controls.
+
+Output ONLY the complete HTML file, from <!DOCTYPE html> to </html>. Make it visually stunning and fully working when opened in a browser. Do not include any explanation outside the code.
