@@ -27,6 +27,7 @@ Unstow with `stow -D home`.
 | `.claude/{CLAUDE.md,RTK.md,settings.json,hooks,skills}` | Claude Code |
 | `.pi/agent/{AGENTS.md,mcp.json,extensions}` | pi |
 | `.ssh/config` | ssh (keys stay out of repo) |
+| `.splashd` | splashd models, conf files, binary (logs and pid stay out) |
 
 ## Excluded on purpose
 
